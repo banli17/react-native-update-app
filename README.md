@@ -1,3 +1,5 @@
+
+
 # react-native-update-app
 
 **【通知】：我们现在线上app采用react-native开发，期间遇到了无数的坑。功能应该涉及了app开发的很多方面。
@@ -64,7 +66,7 @@ dependencies {
 
 1.  打开 `android/app/src/main/java/[...]/MainActivity.java`
 
-*   添加 `import com.reactlibrary.RNUpdateAppPackage;`
+*   添加 `import com.banli17.RNUpdateAppPackage;`
 *   在 `getPackages()`方法里添加 `new RNUpdateAppPackage()` 
 
 2.  在 `android/settings.gradle` 加入:
